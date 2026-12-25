@@ -32,20 +32,23 @@ The application allows users to:
 
 ## 🛠️ Tech Stack
 
-### Programming Language
+<!-- ### Programming Language -->
 - Python
-
-### Machine Learning & Deep Learning
 - TensorFlow / Keras
 - Scikit-learn
 - NumPy
 - Pandas
-
-### Data Visualization
 - Matplotlib
-
-### Web Framework
 - Streamlit
+
+<!-- ### Machine Learning & Deep Learning -->
+
+
+<!-- ### Data Visualization -->
+
+
+<!-- ### Web Framework -->
+
 
 ---
 
