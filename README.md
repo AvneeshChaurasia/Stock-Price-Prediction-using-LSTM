@@ -34,18 +34,21 @@ The application allows users to:
 
 <!-- ### Programming Language -->
 - Python
-
-<!-- ### Machine Learning & Deep Learning -->
 - TensorFlow / Keras
 - Scikit-learn
 - NumPy
 - Pandas
+- Matplotlib
+- Streamlit
+
+<!-- ### Machine Learning & Deep Learning -->
+
 
 <!-- ### Data Visualization -->
-- Matplotlib
+
 
 <!-- ### Web Framework -->
-- Streamlit
+
 
 ---
 
